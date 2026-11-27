@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**anmolg-codes/anmolg-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anmol Gupta 👋
 
-Here are some ideas to get you started:
+### MCA Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing MCA in Artificial Intelligence
+and Data Science.
+
+I'm building my foundations in programming, problem-solving
+and software development.
+
+### 🎯 Currently Learning
+- C++ and Data Structures & Algorithms
+- Python
+- HTML, CSS and JavaScript
+- DBMS and SQL
+- Artificial Intelligence and Data Science
+
+### 🛠️ Technologies
+- Languages: C++, Python
+- Web: HTML, CSS, JavaScript
+- Database: SQL
+- Tools: Git, GitHub, VS Code
+
+### 🚀 Goals
+- Strengthen my problem-solving skills
+- Build practical development projects
+- Explore AI and Machine Learning
+- Prepare for software engineering opportunities
+
+### 📫 Connect with me
+- GitHub: https://github.com/anmolg-codes
+
